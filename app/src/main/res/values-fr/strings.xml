@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Château de Saint-Bonnet-les-Oules</string>
+    <string name="welcome_title">Bienvenue au Château de Saint-Bonnet-les-Oules</string>
+    <string name="welcome_description">Découvrez l'histoire et la beauté de ce château historique situé au cœur de la région de la Loire.</string>
+    <string name="explore_map">Explorer la carte</string>
+    <string name="view_events">Voir les événements</string>
+    <string name="learn_history">Découvrir l'histoire</string>
+    <string name="buy_tickets">Acheter des billets</string>
+    <string name="home">Accueil</string>
+    <string name="map">Carte</string>
+    <string name="events">Événements</string>
+    <string name="history">Histoire</string>
+    <string name="tickets">Billets</string>
+    <string name="about">À propos</string>
+    <string name="contact">Contact</string>
+    <string name="no_events">Aucun événement prévu pour le moment.</string>
+    <string name="loading">Chargement...</string>
+</resources>

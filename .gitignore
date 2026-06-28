@@ -1,0 +1,29 @@
+# Android
+*.iml
+.idea/
+gradle/
+build/
+local.properties
+*.jks
+*.keystore
+
+# Kotlin
+*.ktm
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.google/maps_api_key.properties
+
+# Test files
+*/test/
+*/androidTest/
+
+# Cache
+*.gradle
